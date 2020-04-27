@@ -1,0 +1,7 @@
+Welcome to the VESM2-Lokaverkefni wiki!
+### 4/22/2020
+Byrjaði að láta fjóra takka sem að senda 1,2,3 eða 4 og ég sendi þau númer frá master til slave. Eftir því hvaða númer er sent þá veit slave-inn hvaða átt hann á að fara í t.d. er 1 = hægri, 4 = áfram. Ég tengi líka LCD display-inn svo hann sé tilbúinn.
+### 4/25/2020
+Ég tengi einn DC mótor með L293D chip-inu.
+### 4/27/2020
+Ég tengi annan DC mótor við sama L293D chip-ið og geri kóða svo að ef þú ýtir áfram þá fara DC mótorarnir áfram og ef þú ýtir afturábak þá fara DC mótorarnir afturábak. Ég tengdi líka ultrasonic sensor og lét hann virka en þegar að ég reyndi að senda upplýsingarnar frá honum til master aruino-ins til þess að sýna það á skjánum þá virkaði það ekki.
