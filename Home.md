@@ -7,3 +7,5 @@ Byrjaði að láta fjóra takka sem að senda 1,2,3 eða 4 og ég sendi þau nú
 Ég tengi annan DC mótor við sama L293D chip-ið og geri kóða svo að ef þú ýtir áfram þá fara DC mótorarnir áfram og ef þú ýtir afturábak þá fara DC mótorarnir afturábak. Ég tengdi líka ultrasonic sensor og lét hann virka en þegar að ég reyndi að senda upplýsingarnar frá honum til master aruino-ins til þess að sýna það á skjánum þá virkaði það ekki.
 ### 4/28/2020
 Það gekk upp að senda upplýsingar frá slave-inum til master-ins svo núna get ég sýnt hversu marga sentimetra hlutur er frá ultrasonic sensorinum á LCD skjánum. Ég byrja líka að tengja servo motorana og næ að láta þá báða virka svo núna geturðu beygt til hægri eða vinstri.
+### 5/1/2020
+Byrja að setja upp 3d hönnunina fyrir bílinn. Ég byrja að setja upp Arduino-inn, breadboard-ið og servo motorana því að þeir eru einu partarnir sem að eru í 3d design í tinkercad, hitt þarf ég bara að mæla sjálfur.
