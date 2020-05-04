@@ -8,4 +8,6 @@ Byrjaði að láta fjóra takka sem að senda 1,2,3 eða 4 og ég sendi þau nú
 ### 4/28/2020
 Það gekk upp að senda upplýsingar frá slave-inum til master-ins svo núna get ég sýnt hversu marga sentimetra hlutur er frá ultrasonic sensorinum á LCD skjánum. Ég byrja líka að tengja servo motorana og næ að láta þá báða virka svo núna geturðu beygt til hægri eða vinstri.
 ### 5/1/2020
-Byrja að setja upp 3d hönnunina fyrir bílinn. Ég byrja að setja upp Arduino-inn, breadboard-ið og servo motorana því að þeir eru einu partarnir sem að eru í 3d design í tinkercad, hitt þarf ég bara að mæla sjálfur.
+Byrja að setja upp 3d hönnunina fyrir bílinn. Ég byrja að setja upp Arduino-inn, breadboard-ið og servo motorana því að þeir eru einu partarnir sem að eru í 3d design í tinkercad, hitt þarf ég bara að mæla sjálfur. Ég bjó til servo motor með því að mæla hann í arduino kit-inu mínu og gerði hann í tinkercad til að auðvelda mér mælingar vinnu.
+### 5/4/2020
+Ég byrja að hugsa hvernig besta leiðin til þess að hanna bílinn er og ég byrja á að gera hýsingu fyrir fjarstýringuna. Ég geri hýsinguna fyrir fjarstýringuna með því að láta arduino-inn fyrir ofan breadboardið og arduinoinn er með lok en ekki breadboard-ið því að það mundi gera það flókið að tengja hlutina fyrir fjarstýringuna á breadboard-ið.
