@@ -1,4 +1,4 @@
-* [Kóðinn fyrir master Arduino]()
+* [Kóðinn fyrir master Arduino](https://github.com/SiggiMatti/VESM2-Lokaverkefni/blob/master/master-lokaverkefni-vesm2.ino)
 * [Kóðinn fyrir slave Arduino]()
 * [Tinkercad teikning af rásunum](https://www.tinkercad.com/things/0nuK6xhTp65-lokaverkefni-vesm2)
 * [Uppsetning í Tinkercad fyrir bílinn fyrir prentun](https://www.tinkercad.com/things/h4QYU6cZbOC-fjarstyrdur-bill)
