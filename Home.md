@@ -1,8 +1,8 @@
-[Kóðinn fyrir master Arduino]()
-[Kóðinn fyrir slave Arduino]()
-[Uppsetning í Tinkercad fyrir bílinn fyrir prentun](https://www.tinkercad.com/things/h4QYU6cZbOC-fjarstyrdur-bill)
-[Uppsetning í Tinkercad fyrir fjarstýringuna fyrir prentun](https://www.tinkercad.com/things/h1d25jVbiMn-fjarstyring-fyrir-fjarstyrdan-bil)
-[Uppsetning bíls og fjarstýringar með íhlutum, ekki fyrir prentun](https://www.tinkercad.com/things/g7tEtjnHywC-lokaverkefni-vesm2)
+* [Kóðinn fyrir master Arduino]()
+* [Kóðinn fyrir slave Arduino]()
+* [Uppsetning í Tinkercad fyrir bílinn fyrir prentun](https://www.tinkercad.com/things/h4QYU6cZbOC-fjarstyrdur-bill)
+* [Uppsetning í Tinkercad fyrir fjarstýringuna fyrir prentun](https://www.tinkercad.com/things/h1d25jVbiMn-fjarstyring-fyrir-fjarstyrdan-bil)
+* [Uppsetning bíls og fjarstýringar með íhlutum, ekki fyrir prentun](https://www.tinkercad.com/things/g7tEtjnHywC-lokaverkefni-vesm2)
 
 ### 4/22/2020
 Byrjaði að láta fjóra takka sem að senda 1,2,3 eða 4 og ég sendi þau númer frá master til slave. Eftir því hvaða númer er sent þá veit slave-inn hvaða átt hann á að fara í t.d. er 1 = hægri, 4 = áfram. Ég tengi líka LCD display-inn svo hann sé tilbúinn.
